@@ -1,30 +1,35 @@
-// src/App.js
 
-import logo from './logo.svg';
-import './App.css';
+
+import './App.css'; 
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
+        <h1>오늘의 TMI</h1>
         
-        {/* 수정 1: h1 태그 추가 */}
-        <h1>OSS React 과제 완료!</h1>
-        
-        {/* 수정 2: p 태그 내용 변경 */}
         <p>
-          React 프로젝트 3가지 수정을 완료했습니다. Vercel 배포를 준비합니다.
+          동해물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세 무궁화 삼천리 화려강산 대한사람 대한으로 길이 보전하세. 
         </p>
         
-        {/* 수정 3: a 태그 내용 변경 */}
+        <p>
+          남산위에 저 소나무 철갑을 두른 듯 바람서리 불변함은 우리 기상일세. 무궁화 삼천리 화려강산 대한사람 대한으로 길이 보전하세.
+        </p>
+
+        <p>
+          가을하늘 공활한데 높고 구름 없이 밝은 달은 우리 가슴 일편단심일세. 무궁화 삼천리 화려강산 대한사람 대한으로 길이 보전하세.
+          </p>
+        <p>
+          이 기상과 이 맘으로 충성을 다하여 괴로우나 즐거우나 나라 사랑하세. 무궁화 삼천리 화려강산 대한사람 대한으로 길이 보전하세.
+        </p>
+        
         <a
           className="App-link"
           href="https://github.com/Kimsinyoung-0802" 
           target="_blank"
           rel="noopener noreferrer"
         >
-          내 깃허브 방문하기 (React)
+          김신영의 GitHub (React 프로젝트)
         </a>
       </header>
     </div>
